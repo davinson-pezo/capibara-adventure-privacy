@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad | Privacy Policy - Capibara Adventure</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --card-border: rgba(255, 255, 255, 0.06);
+            --text-primary: #f3f4f6;
+            --text-secondary: #9ca3af;
+            
+            /* Capybara Vibe Accents (Warm Browns & Nature Greens) */
+            --color-capy-brown: #a78bfa; /* Soft violet/brown glow */
+            --color-primary: #f59e0b; /* Amber/Warm Capy color */
+            --color-green: #10b981;
+            --color-blue: #3b82f6;
+            
+            --accent-glow: radial-gradient(circle at 50% -20%, rgba(245, 158, 11, 0.15), transparent 70%);
+        }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                --bg-color: #f8fafc;
+                --card-bg: #ffffff;
+                --card-border: #e2e8f0;
+                --text-primary: #1e293b;
+                --text-secondary: #64748b;
+                --accent-glow: radial-gradient(circle at 50% -20%, rgba(245, 158, 11, 0.05), transparent 70%);
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            background-image: var(--accent-glow);
+            background-attachment: fixed;
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--card-border);
+            position: relative;
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 1rem;
+        }
+
+        .color-dot {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .dot-brown { background-color: var(--color-primary); box-shadow: 0 0 12px var(--color-primary); }
+        .dot-green { background-color: var(--color-green); box-shadow: 0 0 12px var(--color-green); }
+        .dot-blue { background-color: var(--color-blue); box-shadow: 0 0 12px var(--color-blue); }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--text-primary) 30%, var(--color-primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+        }
+
+        /* Language Toggle Button */
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 2rem;
+        }
+
+        .lang-btn {
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: var(--text-primary);
+            padding: 0.5rem 1.2rem;
+            border-radius: 30px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .lang-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .lang-btn.active {
+            background: linear-gradient(135deg, var(--color-primary), #d97706);
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4);
+        }
+
+        /* Sections and Cards */
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: rgba(245, 158, 11, 0.3);
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 24px;
+            background-color: var(--color-primary);
+            border-radius: 3px;
+        }
+
+        .card:nth-child(2) h2::before { background-color: var(--color-green); }
+        .card:nth-child(3) h2::before { background-color: var(--color-blue); }
+        .card:nth-child(4) h2::before { background-color: var(--color-primary); }
+
+        p, ul {
+            color: var(--text-secondary);
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+        }
+
+        ul {
+            list-style-position: inside;
+            list-style-type: none;
+        }
+
+        li {
+            margin-bottom: 0.6rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--color-green);
+            font-weight: bold;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.05) 0%, rgba(16, 185, 129, 0.05) 100%);
+            border: 1px dashed var(--color-primary);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+
+        .contact-link {
+            color: var(--color-primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s ease;
+            display: block;
+            margin: 0.5rem 0;
+        }
+
+        .contact-link:hover {
+            color: #d97706;
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            border-top: 1px solid var(--card-border);
+            margin-top: 4rem;
+        }
+
+        /* Language visibility classes */
+        .lang-section {
+            display: none;
+        }
+
+        .lang-section.visible {
+            display: block;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo-container">
+            <span class="color-dot dot-brown"></span>
+            <span class="color-dot dot-green"></span>
+            <span class="color-dot dot-blue"></span>
+        </div>
+        <h1>Capibara Adventure</h1>
+        <p class="subtitle" id="header-subtitle">Política de Privacidad | Privacy Policy</p>
+    </header>
+
+    <div class="lang-switch">
+        <button class="lang-btn active" onclick="switchLanguage('es')">Español</button>
+        <button class="lang-btn" onclick="switchLanguage('en')">English</button>
+    </div>
+
+    <!-- SPANISH SECTION -->
+    <div id="lang-es" class="lang-section visible">
+        <div class="card">
+            <h2>1. Resumen de Privacidad</h2>
+            <p><strong>Capibara Adventure</strong> es un juego de plataformas y aventuras apto para toda la familia. Respetamos al máximo tu privacidad y creemos firmemente en la transparencia de nuestros productos. Por ello, queremos que lo sepas con total claridad:</p>
+            <p><strong>Nuestra aplicación NO recopila, almacena, comparte ni transmite ningún tipo de información personal, datos identificativos o de uso a servidores externos.</strong></p>
+        </div>
+
+        <div class="card">
+            <h2>2. Recopilación y Uso de Datos (100% Offline)</h2>
+            <p>Queremos darte absoluta tranquilidad sobre el funcionamiento técnico de la aplicación:</p>
+            <ul>
+                <li><strong>Sin registro de usuario:</strong> No es necesario registrarse ni iniciar sesión con cuentas de terceros para jugar.</li>
+                <li><strong>Funcionamiento local:</strong> El juego funciona de forma 100% offline. Toda la lógica del juego y el procesamiento se realizan localmente en tu dispositivo sin necesidad de conexión a internet.</li>
+                <li><strong>UserDefaults locales:</strong> Tu puntuación más alta y estadísticas de juego se guardan únicamente de forma local en tu dispositivo mediante la tecnología estándar <em>UserDefaults</em>. Estos datos nunca salen de tu dispositivo.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>3. Sin Integración con Servicios de Terceros</h2>
+            <p><strong>Capibara Adventure</strong> ha sido diseñado para proteger tu privacidad de forma absoluta:</p>
+            <p>La aplicación no contiene SDKs de terceros, analíticas, redes de anuncios ni integraciones de juego social que recopilen datos personales. Es una experiencia de juego completamente segura y privada.</p>
+        </div>
+
+        <div class="card">
+            <h2>4. Contacto y Soporte</h2>
+            <p>Si tienes alguna pregunta, duda técnica o comentario sobre esta política de privacidad o sobre el funcionamiento del juego, puedes ponerte en contacto directamente con el desarrollador o visitar su perfil de GitHub:</p>
+            <div class="contact-box">
+                <p><strong>Contacto de Soporte:</strong></p>
+                <a class="contact-link" href="mailto:davinson@icloud.com">davinson@icloud.com</a>
+                <a class="contact-link" href="https://github.com/davinson-pezo" target="_blank" rel="noopener">GitHub: davinson-pezo</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ENGLISH SECTION -->
+    <div id="lang-en" class="lang-section">
+        <div class="card">
+            <h2>1. Privacy Summary</h2>
+            <p><strong>Capibara Adventure</strong> is a platform and adventure game suitable for all ages. We highly respect your privacy and firmly believe in products that are clear and transparent. Therefore, we want to declare with absolute clarity:</p>
+            <p><strong>Our application DOES NOT collect, store, share, or transmit any kind of personal information, identifying data, or usage metrics to external servers.</strong></p>
+        </div>
+
+        <div class="card">
+            <h2>2. Data Collection and Usage (100% Offline)</h2>
+            <p>We want to give you absolute peace of mind regarding the technical operation of the app:</p>
+            <ul>
+                <li><strong>No User Registration:</strong> You do not need to register or log in with any third-party accounts to play the game.</li>
+                <li><strong>Offline Experience:</strong> The game works completely offline. All game logic and operations run locally on your device with no internet connection required.</li>
+                <li><strong>Local UserDefaults:</strong> Your highest score and gameplay stats are saved exclusively on your local device using standard <em>UserDefaults</em> technology. This data never leaves your device.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>3. No Third-Party Integrations</h2>
+            <p><strong>Capibara Adventure</strong> has been designed to be as simple and private as possible:</p>
+            <p>The app does not contain third-party SDKs, analytics frameworks, advertisement networks, or social integrations that collect personal data. It is a fully private and safe offline gaming experience.</p>
+        </div>
+
+        <div class="card">
+            <h2>4. Contact & Support</h2>
+            <p>If you have any questions, technical issues, or feedback regarding this privacy policy or the game's operation, you can contact the developer directly or visit their GitHub profile:</p>
+            <div class="contact-box">
+                <p><strong>Support & Contact:</strong></p>
+                <a class="contact-link" href="mailto:davinson@icloud.com">davinson@icloud.com</a>
+                <a class="contact-link" href="https://github.com/davinson-pezo" target="_blank" rel="noopener">GitHub: davinson-pezo</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Davinson Pezo. Todos los derechos reservados. | All rights reserved.</p>
+        <p style="font-size: 0.75rem; margin-top: 0.5rem; color: var(--text-secondary);">Última actualización: 25 de Mayo de 2026 | Last updated: May 25, 2026</p>
+    </footer>
+</div>
+
+<script>
+    function switchLanguage(lang) {
+        // Toggle active button
+        const buttons = document.querySelectorAll('.lang-btn');
+        buttons.forEach(btn => btn.classList.remove('active'));
+        
+        // Find clicked button
+        event.target.classList.add('active');
+        
+        // Toggle sections
+        const sections = document.querySelectorAll('.lang-section');
+        sections.forEach(sec => sec.classList.remove('visible'));
+        
+        const targetSection = document.getElementById('lang-' + lang);
+        targetSection.classList.add('visible');
+    }
+</script>
+</body>
+</html>
